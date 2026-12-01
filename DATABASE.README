@@ -1,0 +1,41 @@
+Database changed
+MariaDB [employee_management]> show tables;
++-------------------------------+
+| Tables_in_employee_management |
++-------------------------------+
+| employees                     |
+| users                         |
++-------------------------------+
+2 rows in set (0.001 sec)
+
+MariaDB [employee_management]> desc employees;
++---------------+------------------------------------+------+-----+---------+----------------+
+| Field         | Type                               | Null | Key | Default | Extra          |
++---------------+------------------------------------+------+-----+---------+----------------+
+| id            | int(11)                            | NO   | PRI | NULL    | auto_increment |
+| employee_name | varchar(50)                        | YES  |     | NULL    |                |
+| email         | varchar(50)                        | YES  |     | NULL    |                |
+| mobile        | int(11)                            | YES  |     | NULL    |                |
+| designation   | varchar(50)                        | YES  |     | NULL    |                |
+| department    | enum('IT','HR','Accounts','Sales') | YES  |     | NULL    |                |
+| salary        | decimal(10,2)                      | YES  |     | NULL    |                |
+| joining_date  | date                               | YES  |     | NULL    |                |
++---------------+------------------------------------+------+-----+---------+----------------+
+8 rows in set (0.003 sec)
+
+MariaDB [employee_management]> desc users;
++------------+------------------------------------+------+-----+---------+----------------+
+| Field      | Type                               | Null | Key | Default | Extra          |
++------------+------------------------------------+------+-----+---------+----------------+
+| id         | int(11)                            | NO   | PRI | NULL    | auto_increment |
+| name       | varchar(50)                        | YES  |     | NULL    |                |
+| email      | varchar(50)                        | YES  | UNI | NULL    |                |
+| password   | varchar(255)                       | YES  |     | NULL    |                |
+| mobile     | int(11)                            | YES  |     | NULL    |                |
+| gender     | varchar(50)                        | YES  |     | NULL    |                |
+| city       | varchar(50)                        | YES  |     | NULL    |                |
+| department | enum('IT','HR','Accounts','Sales') | YES  |     | NULL    |                |
++------------+------------------------------------+------+-----+---------+----------------+
+8 rows in set (0.002 sec)
+
+MariaDB [employee_management]> 
